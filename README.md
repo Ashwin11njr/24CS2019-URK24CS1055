@@ -19,3 +19,9 @@ Register Number:
 8. Merge
 ## Result
 Git operations were successfully performed.
+Add the following content at the end:
+## Feature Update
+This content was added using a separate Git branch.
+Branch Name: feature-update
+Purpose: To demonstrate Git branching.
+Save the file.
